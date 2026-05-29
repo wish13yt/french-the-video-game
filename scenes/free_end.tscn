@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://cdtqopc5637ug"]
+
+[ext_resource type="Texture2D" uid="uid://bj0g3gim77lj6" path="res://assets/graveyard.jpg" id="1_sx47f"]
+[ext_resource type="Texture2D" uid="uid://bctj7m34fi3vu" path="res://assets/bread.jpg" id="2_x3ekf"]
+[ext_resource type="Script" uid="uid://1nkjeqkkccgd" path="res://scenes/end_button.gd" id="3_5tv85"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_bawgm"]
+font_size = 32
+outline_size = 5
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_bkv6q"]
+font_size = 32
+
+[node name="FreeEnd" type="Node2D" unique_id=708249333]
+
+[node name="BoxContainer" type="BoxContainer" parent="." unique_id=2108962642]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 489.0
+offset_top = 304.0
+offset_right = 489.0
+offset_bottom = 304.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="BoxContainer" unique_id=372979538]
+position = Vector2(87.000015, 20.000008)
+scale = Vector2(2.25, 1.6875)
+texture = ExtResource("1_sx47f")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=602273954]
+position = Vector2(609.0001, 517)
+scale = Vector2(0.37695318, 0.45682728)
+texture = ExtResource("2_x3ekf")
+
+[node name="Label" type="Label" parent="." unique_id=904583621]
+offset_left = 459.0
+offset_top = 11.0
+offset_right = 755.0
+offset_bottom = 104.0
+text = "thanks for playing!!
+the end"
+label_settings = SubResource("LabelSettings_bawgm")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="." unique_id=983298018]
+offset_left = 480.0
+offset_top = 125.0
+offset_right = 759.0
+offset_bottom = 204.0
+script = ExtResource("3_5tv85")
+
+[node name="Label" type="Label" parent="Button" unique_id=1725938395]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 18.0
+offset_right = 273.0
+offset_bottom = 63.0
+text = "Cook more bread"
+label_settings = SubResource("LabelSettings_bkv6q")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]
