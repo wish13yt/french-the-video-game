@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://cneif2vp45muk"]
+
+[ext_resource type="Script" uid="uid://1bm1jjif6u4p" path="res://scenes/depression.gd" id="1_3f37p"]
+[ext_resource type="Texture2D" uid="uid://j51p3eyr8mrd" path="res://assets/murderbreadarea.jpg" id="2_m8xah"]
+[ext_resource type="Texture2D" uid="uid://bctj7m34fi3vu" path="res://assets/bread.jpg" id="3_ndsx6"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_bawgm"]
+font_size = 32
+
+[sub_resource type="LabelSettings" id="LabelSettings_3ecbr"]
+font_size = 32
+
+[node name="Depression" type="Node2D" unique_id=738852618]
+script = ExtResource("1_3f37p")
+
+[node name="BoxContainer" type="BoxContainer" parent="." unique_id=805644913]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="BoxContainer" unique_id=619418142]
+position = Vector2(580, 327.5)
+scale = Vector2(2.2578125, 2.5429688)
+texture = ExtResource("2_m8xah")
+
+[node name="BoxContainer2" type="BoxContainer" parent="." unique_id=1715763406]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 570.0
+offset_top = 295.0
+offset_right = 610.0
+offset_bottom = 335.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="BoxContainer2" unique_id=1850837404]
+position = Vector2(56, 88)
+texture = ExtResource("3_ndsx6")
+
+[node name="Label" type="Label" parent="." unique_id=771043503]
+offset_left = 372.0
+offset_top = 162.0
+offset_right = 705.0
+offset_bottom = 255.0
+text = "MY LIFE SUCKSSS
+Please eat me - bread"
+label_settings = SubResource("LabelSettings_bawgm")
+
+[node name="Label2" type="Label" parent="." unique_id=1439445911]
+offset_left = 262.0
+offset_top = -3.0
+offset_right = 588.0
+offset_bottom = 90.0
+text = "SAD SAD BAGUETTE?!
+BE NEED FREE!"
+label_settings = SubResource("LabelSettings_3ecbr")

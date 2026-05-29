@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://c7u2vkhl5jeyy"]
+
+[ext_resource type="Texture2D" uid="uid://dv7v1yrcfaehi" path="res://assets/breadplace.jpg" id="1_ywkia"]
+[ext_resource type="Script" uid="uid://2cou26al7u4c" path="res://scenes/button.gd" id="2_shegc"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_bawgm"]
+font_size = 32
+
+[node name="Cook" type="Node2D" unique_id=1642095397]
+
+[node name="BoxContainer" type="BoxContainer" parent="." unique_id=39575948]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 577.0
+offset_top = 325.0
+offset_right = 577.0
+offset_bottom = 325.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="breadfactory" type="Sprite2D" parent="BoxContainer" unique_id=776616243]
+scale = Vector2(2.2519531, 1.8958943)
+texture = ExtResource("1_ywkia")
+
+[node name="BoxContainer2" type="BoxContainer" parent="." unique_id=583433952]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 417.0
+offset_top = -1.0
+offset_right = 786.0
+offset_bottom = 92.0
+grow_horizontal = 2
+
+[node name="cooking" type="Label" parent="BoxContainer2" unique_id=1384871466]
+layout_mode = 2
+text = "BAGUETTE REAL?!?!?!?!??
+YOU COOK!"
+label_settings = SubResource("LabelSettings_bawgm")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="." unique_id=1972648248]
+offset_left = 27.0
+offset_top = 524.0
+offset_right = 417.0
+offset_bottom = 628.0
+text = "start making (1 SOUL TAKEN FROM THE ELDERLY)"
+script = ExtResource("2_shegc")
+
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]
