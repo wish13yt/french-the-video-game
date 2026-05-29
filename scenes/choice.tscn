@@ -1,3 +1,84 @@
 [gd_scene format=3 uid="uid://dkvrdkq1dkj3b"]
 
+[ext_resource type="Texture2D" uid="uid://j51p3eyr8mrd" path="res://assets/murderbreadarea.jpg" id="1_jt4bu"]
+[ext_resource type="Texture2D" uid="uid://bctj7m34fi3vu" path="res://assets/bread.jpg" id="2_827pk"]
+[ext_resource type="Script" uid="uid://bsh2vj4u5c7y5" path="res://scenes/free.gd" id="3_3iiop"]
+[ext_resource type="Script" uid="uid://dhfkbhihkj77n" path="res://scenes/ear.gd" id="4_1ycek"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_bawgm"]
+font_size = 32
+
+[sub_resource type="LabelSettings" id="LabelSettings_3ecbr"]
+font_size = 25
+
+[sub_resource type="LabelSettings" id="LabelSettings_w20fb"]
+font_size = 25
+
 [node name="Choice" type="Node2D" unique_id=1488646174]
+
+[node name="BoxContainer" type="BoxContainer" parent="." unique_id=1649570164]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="BoxContainer" unique_id=962676416]
+position = Vector2(580, 327.5)
+scale = Vector2(2.2578125, 2.5429688)
+texture = ExtResource("1_jt4bu")
+
+[node name="BoxContainer2" type="BoxContainer" parent="." unique_id=1598358018]
+offset_left = 556.0
+offset_top = 271.0
+offset_right = 556.0
+offset_bottom = 271.0
+
+[node name="Sprite2D" type="Sprite2D" parent="BoxContainer2" unique_id=263522826]
+position = Vector2(56, 88)
+texture = ExtResource("2_827pk")
+
+[node name="Label" type="Label" parent="." unique_id=536948852]
+offset_left = 355.0
+offset_top = 192.0
+offset_right = 714.0
+offset_bottom = 237.0
+text = "PLEASE KILL ME - bread"
+label_settings = SubResource("LabelSettings_bawgm")
+
+[node name="free" type="Button" parent="." unique_id=557894669]
+offset_top = 522.0
+offset_right = 308.0
+offset_bottom = 564.0
+script = ExtResource("3_3iiop")
+
+[node name="Label" type="Label" parent="free" unique_id=390529511]
+layout_mode = 0
+offset_left = 76.0
+offset_top = 2.0
+offset_right = 230.0
+offset_bottom = 37.0
+text = "free baguete"
+label_settings = SubResource("LabelSettings_3ecbr")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ear" type="Button" parent="." unique_id=1995705953]
+offset_top = 563.0
+offset_right = 308.0
+offset_bottom = 605.0
+script = ExtResource("4_1ycek")
+
+[node name="Label" type="Label" parent="ear" unique_id=2122125694]
+layout_mode = 0
+offset_left = 76.0
+offset_top = 4.0
+offset_right = 220.0
+offset_bottom = 39.0
+text = "eat baguete"
+label_settings = SubResource("LabelSettings_w20fb")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="free" to="free" method="_on_pressed"]
+[connection signal="pressed" from="ear" to="ear" method="_on_pressed"]
