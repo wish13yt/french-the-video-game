@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://caxfqlv6e806m"]
+
+[ext_resource type="Texture2D" uid="uid://j51p3eyr8mrd" path="res://assets/murderbreadarea.jpg" id="1_mdhbk"]
+[ext_resource type="Script" uid="uid://1nkjeqkkccgd" path="res://scenes/end_button.gd" id="2_a115j"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_bawgm"]
+font_size = 64
+
+[sub_resource type="LabelSettings" id="LabelSettings_3ecbr"]
+font_size = 32
+
+[sub_resource type="LabelSettings" id="LabelSettings_w20fb"]
+font_size = 32
+
+[node name="Eat" type="Node2D" unique_id=474791883]
+
+[node name="BoxContainer" type="BoxContainer" parent="." unique_id=1162091341]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="BoxContainer" unique_id=2100210901]
+position = Vector2(580, 327.5)
+scale = Vector2(2.2578125, 2.5429688)
+texture = ExtResource("1_mdhbk")
+
+[node name="Label" type="Label" parent="." unique_id=45069109]
+offset_left = 381.0
+offset_top = 137.0
+offset_right = 800.0
+offset_bottom = 225.0
+text = "GAME OVER!!!"
+label_settings = SubResource("LabelSettings_bawgm")
+
+[node name="Label2" type="Label" parent="." unique_id=1016029066]
+offset_left = 429.0
+offset_top = 221.0
+offset_right = 765.0
+offset_bottom = 266.0
+text = "you ate the baguete :("
+label_settings = SubResource("LabelSettings_3ecbr")
+
+[node name="Button" type="Button" parent="." unique_id=1774973051]
+offset_left = 454.0
+offset_top = 269.0
+offset_right = 733.0
+offset_bottom = 348.0
+script = ExtResource("2_a115j")
+
+[node name="Label" type="Label" parent="Button" unique_id=378191361]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 18.0
+offset_right = 273.0
+offset_bottom = 63.0
+text = "Cook more bread"
+label_settings = SubResource("LabelSettings_w20fb")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]
