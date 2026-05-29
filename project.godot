@@ -13,7 +13,7 @@ config_version=5
 config/name="French: The Video Game"
 run/main_scene="uid://dd8k3v51i2v1b"
 config/features=PackedStringArray("4.7", "Forward Plus")
-config/icon="res://icon.svg"
+config/icon="uid://bctj7m34fi3vu"
 
 [display]
 
